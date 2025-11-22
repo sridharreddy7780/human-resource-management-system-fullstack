@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* App theme */
+:root {
+  --accent: #2563eb; /* blue-600 */
+  --muted: #6b7280;  /* slate-500 */
+}
+
+html,body,#root { height: 100%; }
